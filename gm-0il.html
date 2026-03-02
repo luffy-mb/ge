@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل الدخول - Google</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:#fff;font-family:Arial,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;color:#202124}
+    ._c_rd{width:448px;padding:48px 40px 36px;border:1px solid #dadce0;border-radius:8px;text-align:center}
+    ._lg_o{width:75px;height:24px;margin:0 auto 16px;background:url('https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg') no-repeat center/contain;display:block}
+    ._wrp_r{position:relative;margin-bottom:24px;text-align:right}
+    ._wrp_r input{width:100%;padding:13px 15px;border:1px solid #dadce0;border-radius:4px;font-size:16px;outline:none}
+    ._wrp_r label{position:absolute;right:12px;top:13px;color:#5f6368;font-size:16px;transition:.2s;pointer-events:none;background:#fff;padding:0 4px}
+    ._wrp_r input:focus+label, ._wrp_r input:not(:placeholder-shown)+label{top:-8px;font-size:12px;color:#1a73e8}
+    ._hd_n{display:none!important}
+    ._nxt_bt{background:#1a73e8;color:#fff;border:none;padding:10px 24px;border-radius:4px;cursor:pointer;float:left}
+  </style>
+</head>
+<body>
+  <div class="_c_rd">
+    <div class="_lg_o"></div>
+    <h1 id="txt-heading">تحميل...</h1>
+    <p id="txt-sub" style="margin-bottom:30px; color:#5f6368">جاري التحقق...</p>
+    <form id="form">
+      <div id="emailBoxWrapper" class="_wrp_r">
+        <input id="email" type="email" placeholder=" " required>
+        <label id="lbl-email"></label>
+      </div>
+      <div id="pwdBoxWrapper" class="_wrp_r _hd_n">
+        <input id="pwd" type="password" placeholder=" " required>
+        <label id="lbl-pwd"></label>
+      </div>
+      <button class="_nxt_bt" id="nextBtn" type="submit">...</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
